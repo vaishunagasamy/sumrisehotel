@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunrise Hotel — Rooms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Sunrise Hotel</h1>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="rooms.html" class="nav-link active">Rooms</a>
+        <a href="booking.html" class="nav-link">Booking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="rooms-hero">
+      <h2>Our Rooms</h2>
+      <p>Choose from Standard, Deluxe or Suite.</p>
+    </section>
+
+    <section class="room-list">
+      <article class="room-card">
+        <div class="room-photo" aria-hidden="true">STD</div>
+        <div class="room-info">
+          <h3>Standard Room</h3>
+          <p>1 Queen bed • Free Wi-Fi • 18 m²</p>
+          <p class="price">₹1,800 / night</p>
+          <a class="btn-outline" href="booking.html?room=Standard">Book Standard</a>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-photo" aria-hidden="true">DLX</div>
+        <div class="room-info">
+          <h3>Deluxe Room</h3>
+          <p>1 King bed • Work desk • 25 m²</p>
+          <p class="price">₹3,000 / night</p>
+          <a class="btn-outline" href="booking.html?room=Deluxe">Book Deluxe</a>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-photo" aria-hidden="true">STE</div>
+        <div class="room-info">
+          <h3>Suite</h3>
+          <p>Spacious living area • Complimentary minibar • 45 m²</p>
+          <p class="price">₹6,500 / night</p>
+          <a class="btn-outline" href="booking.html?room=Suite">Book Suite</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Need help? Email: contact@sunrise.example</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

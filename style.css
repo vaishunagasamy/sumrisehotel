@@ -1,0 +1,57 @@
+/* Basic reset & layout */
+:root {
+  --max-width: 1000px;
+  --accent: #ff7a59;
+  --muted: #666;
+  --bg: #f7f7f8;
+}
+* { box-sizing: border-box; }
+html,body { height:100%; margin:0; font-family: "Segoe UI", Roboto, Arial, sans-serif; color:#222; background:var(--bg); }
+.container { width:90%; max-width:var(--max-width); margin:0 auto; }
+
+/* Header */
+.site-header { background:#fff; border-bottom:1px solid #e6e6e6; }
+.header-inner { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+.logo { margin:0; font-size:20px; color:var(--accent); }
+nav a { margin-left:14px; text-decoration:none; color:#333; padding:6px 8px; border-radius:6px; }
+nav a.active { background:#f0f0f0; }
+
+/* Hero */
+.hero { text-align:center; padding:56px 0 32px; }
+.hero h2 { font-size:32px; margin:0 0 8px; }
+.btn { display:inline-block; padding:10px 16px; background:var(--accent); color:white; border-radius:8px; text-decoration:none; margin-top:12px; border:none; cursor:pointer; }
+.btn-outline { display:inline-block; padding:8px 12px; border:1px solid #ccc; background:white; border-radius:8px; text-decoration:none; color:#333; }
+
+/* Features / Cards */
+.features { display:flex; gap:16px; margin:24px 0; flex-wrap:wrap; }
+.card { background:white; padding:18px; flex:1 1 220px; border-radius:10px; box-shadow:0 6px 18px rgba(50,50,93,0.04); }
+
+/* About */
+.about { margin:28px 0 60px; background:white; padding:18px; border-radius:10px; }
+
+/* Rooms list */
+.room-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:18px 0 40px; }
+.room-card { display:flex; gap:12px; background:white; padding:14px; align-items:center; border-radius:10px; }
+.room-photo { width:76px; height:76px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-weight:bold; color:white; background:#ddd; }
+.room-info h3 { margin:0 0 6px; }
+.price { font-weight:700; margin:8px 0; }
+
+/* Booking page */
+.booking-page { display:grid; grid-template-columns: 1fr 420px; gap:24px; padding:18px 0 60px; }
+.booking-form { background:white; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(50,50,93,0.04); display:flex; flex-direction:column; gap:10px; }
+.booking-form label { display:flex; flex-direction:column; font-size:14px; color:#333; }
+.booking-form input, .booking-form select { padding:8px; border-radius:6px; border:1px solid #ddd; margin-top:6px; }
+.booking-form .inline { display:inline-block; width:48%; }
+.form-actions { display:flex; gap:8px; margin-top:6px; }
+.bookings-list { background:white; padding:14px; border-radius:10px; min-height:120px; box-shadow:0 6px 18px rgba(50,50,93,0.04); }
+.booking-item { border-bottom:1px dashed #eee; padding:10px 0; }
+.booking-item:last-child { border-bottom:none; }
+
+/* Footer */
+.site-footer { margin-top:40px; text-align:center; padding:18px 0; color:var(--muted); font-size:14px; }
+
+/* Responsive */
+@media (max-width:880px) {
+  .booking-page { grid-template-columns: 1fr; }
+  .header-inner { flex-direction:column; gap:8px; align-items:flex-start; }
+}

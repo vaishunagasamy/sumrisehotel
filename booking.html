@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunrise Hotel — Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Sunrise Hotel</h1>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="rooms.html" class="nav-link">Rooms</a>
+        <a href="booking.html" class="nav-link active">Booking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container booking-page">
+    <section class="booking-form-section">
+      <h2>Make a Booking</h2>
+      <form id="bookingForm" class="booking-form">
+        <label>
+          Full name
+          <input type="text" id="name" required />
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" required />
+        </label>
+
+        <label>
+          Phone
+          <input type="tel" id="phone" required />
+        </label>
+
+        <label>
+          Room type
+          <select id="roomType">
+            <option>Standard</option>
+            <option>Deluxe</option>
+            <option>Suite</option>
+          </select>
+        </label>
+
+        <label class="inline">
+          Check-in
+          <input type="date" id="checkin" required />
+        </label>
+
+        <label class="inline">
+          Check-out
+          <input type="date" id="checkout" required />
+        </label>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Reserve</button>
+          <button class="btn-outline" type="button" id="clearStorage">Clear All Bookings</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="bookings-list-section">
+      <h2>Your Bookings (saved locally)</h2>
+      <div id="bookingsList" class="bookings-list">
+        <!-- JS will populate -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Bookings stored locally in your browser (localStorage).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
